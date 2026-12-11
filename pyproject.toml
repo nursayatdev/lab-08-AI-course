@@ -1,0 +1,17 @@
+[project]
+name = "shoplearn"
+version = "0.1.0"
+description = "Persistent Q-learning and value iteration for the shop MDP."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==1.26.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
